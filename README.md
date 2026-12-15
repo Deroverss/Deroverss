@@ -1,16 +1,50 @@
-## Hi there 👋
 
-<!--
-**NV193/NV193** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">D E R O V E R</h1>
 
-Here are some ideas to get you started:
+<p align="center">
+  Bot Development • Automation • Cybersecurity
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Linux-181717?style=for-the-badge&logo=linux&logoColor=white"/>
+</p>
+
+---
+
+## About Me
+
+Independent developer interested in Discord bot
+development, automation, cybersecurity,
+and network operations.
+
+## Areas of Interest
+
+- Discord Bot Development
+- Automation & Scripting
+- Cybersecurity
+- Network Operations
+- Linux Environments
+
+## Featured Project
+
+### ATHER CONTROL
+
+Discord Bot Project.
+
+[Legal Documentation](https://github.com/NV193/ather-control-legal)
+
+---
+
+## GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=NV193&show_icons=true&theme=github_dark&hide_border=true"/>
+</p>
+
+---
+
+<p align="center">
+  <i>Build in silence. Let the code speak.</i>
+</p>
