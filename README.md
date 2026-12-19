@@ -1,5 +1,3 @@
-# Hey, I'm Derover 👋
-
 Independent developer · Web development · Discord bots · Automation
 
 <img src="https://img.shields.io/badge/WEB-DEVELOPMENT-2563EB?style=for-the-badge" alt="Web development" /> <img src="https://img.shields.io/badge/DISCORD-BOTS-5865F2?style=for-the-badge" alt="Discord bots" /> <img src="https://img.shields.io/badge/CUSTOM-AUTOMATION-0F766E?style=for-the-badge" alt="Custom automation" />
