@@ -28,9 +28,15 @@ The public project page includes a getting-started guide, commands, updates, and
 
 ## Languages & tools
 
-**Languages:** JavaScript · HTML · CSS
+**Languages**
 
-**Tools & platforms:** Node.js · Discord API · Lavalink · Git · Linux
+<img src="https://skillicons.dev/icons?i=js,html,css&theme=dark" alt="JavaScript, HTML and CSS" />
+
+**Tools & platforms**
+
+<img src="https://skillicons.dev/icons?i=nodejs,discord,git,linux&theme=dark" alt="Node.js, Discord API, Git and Linux" />
+
+Also working with **Lavalink** for music playback.
 
 ---
 
