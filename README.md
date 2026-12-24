@@ -1,61 +1,39 @@
 <div align="center">
 
-# Building systems that keep communities moving.
+# Hi, I'm Derover
 
-Discord infrastructure · Web development · Automation
+**Web & Discord Developer**
 
-**Reliable by design. Simple to use.**
+I build websites, Discord bots, and tools for online communities.
 
-[Featured work](#featured-work) · [Engineering milestones](#engineering-milestones) · [Focus](#focus)
+[Featured project](#featured-project) · [What I do](#what-i-do) · [Languages--tools](#languages--tools)
 
 </div>
 
 ---
 
-## Featured work
+## What I do
 
-### ATHER CONTROL
-**One Controller. Multiple Music Workers. Independent server experiences.**
+- **Web development** — building clear, practical websites and interfaces.
+- **Discord development** — creating bots, interactions, and tools for communities.
+- **Automation** — making everyday tasks simpler and more efficient.
 
-A Discord music system designed to manage multiple voice channels and servers through a single control experience.
+## Featured project
 
-| Area | What I built |
-| :--- | :--- |
-| Architecture | A central Controller with a scalable network of Music Workers. |
-| Server isolation | Independent queues, playback sessions, permissions, and settings for each server. |
-| Playback reliability | Transition protection, stale-event handling, reconnection, and session cleanup. |
-| Everyday controls | Compact slash commands, a control panel, and automatic Now Playing cards. |
-| Voice channel boundaries | Controls and queues scoped to the user's voice channel and the relevant Worker. |
-| Always-on sessions | Admin-configured 24/7 voice presence with automatic rejoining. |
+### [AtherBot](https://github.com/NV193/atherbot)
 
-The implementation is maintained in a private repository. This profile shares the project's capabilities and engineering milestones.
+A Discord music experience powered by **ATHER CONTROL**, bringing music playback and server controls together through one Controller and a network of Music Workers.
 
-## Engineering milestones
+The public project page includes a getting-started guide, commands, updates, and a place to share feedback.
 
-- **Built for multiple communities:** separated server state so activity in one server does not interfere with another.
-- **Made playback more resilient:** addressed Skip transitions, delayed playback events, and player lifecycle cleanup.
-- **Improved the user experience:** shortened commands, clarified responses, and automated music cards.
-- **Strengthened control boundaries:** linked card actions to their own Worker and required users to share its voice channel.
-- **Added persistent voice presence:** reserved one Worker for a server's 24/7 channel while leaving others available.
-- **Documented releases:** kept a readable history of additions, fixes, and removed features.
+## Languages & tools
 
-## Focus
+**Languages:** JavaScript · HTML · CSS
 
-**Discord systems**  
-Bots, interactions, permissions, multi-server configuration, and background workers.
-
-**Web development**  
-Clear interfaces and practical experiences for users and communities.
-
-**Automation**  
-Tools that reduce repetitive work and make day-to-day operations easier.
-
-## Working stack
-
-`JavaScript` · `Node.js` · `Discord API` · `Lavalink` · `HTML` · `CSS` · `Python` · `Git` · `Linux`
+**Tools & platforms:** Node.js · Discord API · Lavalink · Git · Linux
 
 ---
 
 <div align="center">
-<sub>Build with purpose. Improve with every release.</sub>
+<sub>Building useful experiences for communities.</sub>
 </div>
