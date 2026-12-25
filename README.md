@@ -8,7 +8,7 @@
 
   ## What I'm working on
 
-  ### [AtherBot](https://github.com/NV193/atherbot)
+  ### [AtherBot](https://github.com/Deroverss/atherbot)
 
   A music bot for Discord servers.
 
